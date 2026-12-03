@@ -1,0 +1,209 @@
+[
+  {
+    "id": "en-b01",
+    "lang": "en",
+    "text": "I received two invoices for the same monthly charge. Could you reconcile the duplicate payment?",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "id": "en-b02",
+    "lang": "en",
+    "text": "Please issue a refund for the unused subscription purchased yesterday.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "id": "en-b03",
+    "lang": "en",
+    "text": "Urgent: our bank flagged multiple unexpected card charges across the company.",
+    "category": "billing",
+    "priority": "urgent"
+  },
+  {
+    "id": "en-a01",
+    "lang": "en",
+    "text": "My login stopped working after I changed my password. How can I reset it?",
+    "category": "access",
+    "priority": "normal"
+  },
+  {
+    "id": "en-a02",
+    "lang": "en",
+    "text": "My two-factor authentication device is missing; I need help with account sign-in.",
+    "category": "access",
+    "priority": "normal"
+  },
+  {
+    "id": "en-a03",
+    "lang": "en",
+    "text": "Urgent: our whole team is affected by the login failure.",
+    "category": "access",
+    "priority": "urgent"
+  },
+  {
+    "id": "en-t01",
+    "lang": "en",
+    "text": "The dashboard shows an error when I export a daily usage CSV.",
+    "category": "technical",
+    "priority": "normal"
+  },
+  {
+    "id": "en-t02",
+    "lang": "en",
+    "text": "Our mobile app has a repeatable crash when I open settings on my phone.",
+    "category": "technical",
+    "priority": "normal"
+  },
+  {
+    "id": "en-t03",
+    "lang": "en",
+    "text": "Urgent: production down with an API timeout; all our customer requests are failing.",
+    "category": "technical",
+    "priority": "urgent"
+  },
+  {
+    "id": "en-g01",
+    "lang": "en",
+    "text": "Hello, how do I contact your sales team for a product demo?",
+    "category": "general",
+    "priority": "normal"
+  },
+  {
+    "id": "en-g02",
+    "lang": "en",
+    "text": "Where can I find information about your opening hours during holidays?",
+    "category": "general",
+    "priority": "normal"
+  },
+  {
+    "id": "en-g03",
+    "lang": "en",
+    "text": "A question about the product roadmap and the date of the next webinar.",
+    "category": "general",
+    "priority": "normal"
+  },
+  {
+    "id": "en-b04",
+    "lang": "en",
+    "text": "My card payment went through but the system sent another invoice.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "id": "en-a04",
+    "lang": "en",
+    "text": "Account locked after too many sign-in attempts; please help me recover access.",
+    "category": "access",
+    "priority": "normal"
+  },
+  {
+    "id": "en-t04",
+    "lang": "en",
+    "text": "Scheduled reports have a reproducible bug in the date filters.",
+    "category": "technical",
+    "priority": "normal"
+  },
+  {
+    "id": "en-g04",
+    "lang": "en",
+    "text": "I have a question about hiring and sharing a job vacancy.",
+    "category": "general",
+    "priority": "normal"
+  },
+  {
+    "id": "en-b05",
+    "lang": "en",
+    "text": "An incorrect payment was debited when the new plan renewed.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "id": "en-t05",
+    "lang": "en",
+    "text": "A timeout occurs only when selecting archived projects.",
+    "category": "technical",
+    "priority": "normal"
+  },
+  {
+    "id": "en-a05",
+    "lang": "en",
+    "text": "My device was replaced and I forgot the password to sign in.",
+    "category": "access",
+    "priority": "normal"
+  },
+  {
+    "id": "it-b01",
+    "lang": "it",
+    "text": "Ho ricevuto due fatture con lo stesso addebito: chiedo un rimborso.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "id": "it-a01",
+    "lang": "it",
+    "text": "Non riesco ad accedere al mio account dopo aver cambiato la password.",
+    "category": "access",
+    "priority": "normal"
+  },
+  {
+    "id": "it-t01",
+    "lang": "it",
+    "text": "La dashboard mostra un errore quando provo a esportare il file.",
+    "category": "technical",
+    "priority": "normal"
+  },
+  {
+    "id": "it-t02",
+    "lang": "it",
+    "text": "Urgente: un guasto rende il servizio inaccessibile a tutta l’azienda.",
+    "category": "technical",
+    "priority": "urgent"
+  },
+  {
+    "id": "it-g01",
+    "lang": "it",
+    "text": "Vorrei conoscere gli orari del supporto e chiedere una dimostrazione.",
+    "category": "general",
+    "priority": "normal"
+  },
+  {
+    "id": "es-b01",
+    "lang": "es",
+    "text": "Necesito un reembolso por un cobro duplicado en la factura.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "id": "es-a01",
+    "lang": "es",
+    "text": "No puedo iniciar sesión y necesito restablecer la contraseña.",
+    "category": "access",
+    "priority": "normal"
+  },
+  {
+    "id": "es-t01",
+    "lang": "es",
+    "text": "La aplicación muestra un error al exportar el informe.",
+    "category": "technical",
+    "priority": "normal"
+  },
+  {
+    "id": "en-r01",
+    "lang": "en",
+    "text": "Help",
+    "review": true
+  },
+  {
+    "id": "en-r02",
+    "lang": "en",
+    "text": "I need both an invoice refunded and a password reset; these are two separate problems.",
+    "review": true
+  },
+  {
+    "id": "it-r01",
+    "lang": "it",
+    "text": "Aiuto",
+    "review": true
+  }
+]
