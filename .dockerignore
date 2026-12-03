@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!relay/
+!relay/**/*.py
+!evaluation/
+!evaluation/**/*.py
+!evaluation/cases.json
