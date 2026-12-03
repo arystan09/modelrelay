@@ -1,0 +1,71 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile Python sources and run tests
+        run: |
+          python -m compileall -q relay evaluation tests scripts
+          python -m unittest discover -s tests -v
+      - name: Verify the release gate and block a complete provider outage
+        run: |
+          python -m evaluation.run --candidate-scenario flaky --require-pass --output gate.json
+          python -m evaluation.run --candidate-scenario outage --output gate-blocked.json
+          python -c "import json; assert json.load(open('gate-blocked.json'))['passed'] is False"
+      - name: Start clean Compose stack and smoke-test stable
+        run: |
+          docker compose config --quiet
+          docker compose up --build --wait --wait-timeout 45
+          python scripts/demo.py --route stable-v1
+      - name: Reject outage and promote the replayed candidate
+        run: |
+          if python scripts/release.py promote --compose --report gate-blocked.json; then
+            echo "Unexpected promotion" && exit 1
+          fi
+          python scripts/demo.py --route stable-v1
+          python scripts/release.py promote --compose --report gate.json
+          python scripts/demo.py --route candidate-v2
+      - name: Roll back and smoke-test new tickets on stable
+        run: |
+          python scripts/release.py rollback --compose
+          python scripts/demo.py --route stable-v1
+      - name: Save tested release artifacts on version tags
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: docker image save modelrelay:local | gzip > modelrelay-image.tar.gz
+      - name: Upload gate evidence
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: release-evidence
+          path: |
+            gate.json
+            gate-blocked.json
+            modelrelay-image.tar.gz
+          if-no-files-found: ignore
+      - name: Stop Compose
+        if: always()
+        run: docker compose down -v
