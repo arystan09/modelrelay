@@ -45,3 +45,7 @@ support dataset. The candidate has a larger rule vocabulary and the simulated
 providers share a similar decision policy. The outcome demonstrates a paired
 quality gate and failure handling, not multilingual production performance,
 live model quality, latency, throughput, or cost.
+
+## Local model experiment
+
+The separate [paired prompt comparison](local_prompts.md) uses real local inference, the same synthetic tickets, and no fallback. It does not affect release decisions.
