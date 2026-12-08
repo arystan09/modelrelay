@@ -1,0 +1,690 @@
+{
+  "model": "qwen2.5-0.5b-instruct-q4_k_m",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "runtime": "llama.cpp b7353; AMD EPYC 9V74 x86_64 CPU; 4 threads; ctx=2048; 1 slot",
+  "platform": "Linux x86_64",
+  "corpus_sha256": "6cf0b99a05624856c8d6e15d996d2bf2a5fc552fb3480b4cb8c1c580abd50a44",
+  "sampling": {
+    "temperature": 0,
+    "max_tokens": 128,
+    "seed": 42,
+    "stream": false
+  },
+  "schema_constrained": true,
+  "summary": {
+    "baseline": {
+      "cases": 30,
+      "valid": 30,
+      "correct": 3,
+      "review_null": 30,
+      "invalid_or_unavailable": 0,
+      "review_if_no_fallback": 30,
+      "missed_expected_reviews": 0,
+      "p50_valid_ms": 332.27,
+      "p95_valid_ms": 1031.43
+    },
+    "explicit-rubric": {
+      "cases": 30,
+      "valid": 30,
+      "correct": 3,
+      "review_null": 30,
+      "invalid_or_unavailable": 0,
+      "review_if_no_fallback": 30,
+      "missed_expected_reviews": 0,
+      "p50_valid_ms": 216.24,
+      "p95_valid_ms": 385.6
+    }
+  },
+  "paired": {
+    "rubric_only_correct": [],
+    "baseline_only_correct": []
+  },
+  "rows": {
+    "baseline": [
+      {
+        "id": "en-b01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 316.15
+      },
+      {
+        "id": "en-b02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 289.02
+      },
+      {
+        "id": "en-b03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 292.57
+      },
+      {
+        "id": "en-a01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 298.09
+      },
+      {
+        "id": "en-a02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 467.15
+      },
+      {
+        "id": "en-a03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 273.28
+      },
+      {
+        "id": "en-t01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 300.94
+      },
+      {
+        "id": "en-t02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 311.64
+      },
+      {
+        "id": "en-t03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 303.96
+      },
+      {
+        "id": "en-g01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 422.19
+      },
+      {
+        "id": "en-g02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 290.41
+      },
+      {
+        "id": "en-g03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 568.47
+      },
+      {
+        "id": "en-b04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 394.44
+      },
+      {
+        "id": "en-a04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 448.8
+      },
+      {
+        "id": "en-t04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 350.55
+      },
+      {
+        "id": "en-g04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 716.22
+      },
+      {
+        "id": "en-b05",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 1031.43
+      },
+      {
+        "id": "en-t05",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 1066.17
+      },
+      {
+        "id": "en-a05",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 435.6
+      },
+      {
+        "id": "it-b01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 342.91
+      },
+      {
+        "id": "it-a01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 414.49
+      },
+      {
+        "id": "it-t01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 331.3
+      },
+      {
+        "id": "it-t02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 365.83
+      },
+      {
+        "id": "it-g01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 321.53
+      },
+      {
+        "id": "es-b01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 292.37
+      },
+      {
+        "id": "es-a01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 349.4
+      },
+      {
+        "id": "es-t01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 258.72
+      },
+      {
+        "id": "en-r01",
+        "status": "valid",
+        "decision": null,
+        "expected": null,
+        "correct": true,
+        "ms": 209.09
+      },
+      {
+        "id": "en-r02",
+        "status": "valid",
+        "decision": null,
+        "expected": null,
+        "correct": true,
+        "ms": 290.1
+      },
+      {
+        "id": "it-r01",
+        "status": "valid",
+        "decision": null,
+        "expected": null,
+        "correct": true,
+        "ms": 333.24
+      }
+    ],
+    "explicit-rubric": [
+      {
+        "id": "en-b01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 733.03
+      },
+      {
+        "id": "en-b02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 201.16
+      },
+      {
+        "id": "en-b03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 207.41
+      },
+      {
+        "id": "en-a01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 216.72
+      },
+      {
+        "id": "en-a02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 200.97
+      },
+      {
+        "id": "en-a03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 205.91
+      },
+      {
+        "id": "en-t01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 224.24
+      },
+      {
+        "id": "en-t02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 219.88
+      },
+      {
+        "id": "en-t03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 215.76
+      },
+      {
+        "id": "en-g01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 202.63
+      },
+      {
+        "id": "en-g02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 214.12
+      },
+      {
+        "id": "en-g03",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 231.58
+      },
+      {
+        "id": "en-b04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 192.44
+      },
+      {
+        "id": "en-a04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 216.75
+      },
+      {
+        "id": "en-t04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 211.51
+      },
+      {
+        "id": "en-g04",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 230.63
+      },
+      {
+        "id": "en-b05",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 346.39
+      },
+      {
+        "id": "en-t05",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 227.18
+      },
+      {
+        "id": "en-a05",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 385.6
+      },
+      {
+        "id": "it-b01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 234.74
+      },
+      {
+        "id": "it-a01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 229.18
+      },
+      {
+        "id": "it-t01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 214.3
+      },
+      {
+        "id": "it-t02",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "urgent"
+        },
+        "correct": false,
+        "ms": 219.94
+      },
+      {
+        "id": "it-g01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "general",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 215.07
+      },
+      {
+        "id": "es-b01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "billing",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 200.66
+      },
+      {
+        "id": "es-a01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "access",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 172.48
+      },
+      {
+        "id": "es-t01",
+        "status": "valid",
+        "decision": null,
+        "expected": {
+          "category": "technical",
+          "priority": "normal"
+        },
+        "correct": false,
+        "ms": 241.68
+      },
+      {
+        "id": "en-r01",
+        "status": "valid",
+        "decision": null,
+        "expected": null,
+        "correct": true,
+        "ms": 188.42
+      },
+      {
+        "id": "en-r02",
+        "status": "valid",
+        "decision": null,
+        "expected": null,
+        "correct": true,
+        "ms": 233.39
+      },
+      {
+        "id": "it-r01",
+        "status": "valid",
+        "decision": null,
+        "expected": null,
+        "correct": true,
+        "ms": 171.99
+      }
+    ]
+  }
+}

@@ -52,4 +52,6 @@ python scripts/demo.py --route candidate-v2
 
 Promotion re-runs the gate and changes the active route on the running instance. Roll back with `python scripts/release.py rollback --compose`. Omit `--compose` when running the API and worker on the host. A route change applies only to new tickets. Use `--candidate-scenario outage` to see a blocked candidate. The fixtures and providers are synthetic; results measure this routing and release workflow, not live LLM quality, token cost, or production performance.
 
+[Local model evaluation](evaluation/local_prompts.md): two prompts, one real 0.5B model, 30 synthetic tickets, no fallback. Both abstained on all 30.
+
 [Architecture and limits](docs/architecture.md) · [Why this project](docs/market.md)
